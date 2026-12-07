@@ -44,7 +44,7 @@ Soy **Alejandro**, desarrollador web de **Villavicencio, Colombia** 🇨🇴. Me
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/pulposky/Sistema_POS-demo">
-        <img src="https://raw.githubusercontent.com/pulposky/Sistema_POS-demo/main/capturas/vender.png" alt="Pantalla de venta del Sistema POS" />
+        <img src="assets/pos-vender.png" alt="Pantalla de venta del Sistema POS" />
       </a>
       <h3>🧾 <a href="https://github.com/pulposky/Sistema_POS-demo">Sistema POS</a></h3>
       <p>Punto de venta de escritorio: venta rápida con teclado, cobro en efectivo, transferencia, Nequi, tarjeta o crédito, <b>caja por turno</b> con cierre en Excel, facturas, inventario y permisos por cajero.</p>
