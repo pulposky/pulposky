@@ -8,6 +8,9 @@
 <h3 align="center">Alejandro / Desarrollador Web Fullstack</h3>
 
 <div align="center">
+<a href="https://portafoliosalejandro.github.io/">
+  <img src="https://img.shields.io/badge/PORTAFOLIO-57606a?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=57606a" alt="Portafolio" />
+</a>
 <a href="mailto:alejogarcia0324@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-57606a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=57606a" alt="Email" />
 </a>
@@ -72,13 +75,12 @@ Trabajo bien en equipo, cumplo con mis compromisos y prefiero la comunicación c
 
 <div align="center">
 
-<a href="https://github.com/pulposky/fullstack-learning"><img src="https://img.shields.io/badge/fullstack--learning-57606a?style=for-the-badge&logo=github&logoColor=white&labelColor=57606a" alt="fullstack-learning" /></a>
 <a href="https://github.com/pulposky/Sistema_POS-demo"><img src="https://img.shields.io/badge/Sistema__POS-57606a?style=for-the-badge&logo=github&logoColor=white&labelColor=57606a" alt="Sistema_POS" /></a>
 <a href="https://github.com/pulposky/Marketplace-demo"><img src="https://img.shields.io/badge/Marketplace-57606a?style=for-the-badge&logo=github&logoColor=white&labelColor=57606a" alt="Marketplace" /></a>
 
 </div>
 
-### ⚙️ [fullstack-learning](https://github.com/pulposky/fullstack-learning)
+### ⚙️ fullstack-learning *(repositorio privado)*
 
 Proyecto de práctica para nivelar el trabajo fullstack: **React (JSX)** en el cliente y **Node.js/Express + Knex** en el servidor, migrando progresivamente de JavaScript a **TypeScript**. Incluye React Router, CSS Modules, API REST, acceso a MySQL con Knex y una estructura con **Atomic Design**.
 
