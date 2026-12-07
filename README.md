@@ -73,7 +73,7 @@ Trabajo bien en equipo, cumplo con mis compromisos y prefiero la comunicación c
 <div align="center">
 
 <a href="https://github.com/pulposky/fullstack-learning"><img src="https://img.shields.io/badge/fullstack--learning-57606a?style=for-the-badge&logo=github&logoColor=white&labelColor=57606a" alt="fullstack-learning" /></a>
-<a href="https://github.com/pulposky/Sistema_POS"><img src="https://img.shields.io/badge/Sistema__POS-57606a?style=for-the-badge&logo=github&logoColor=white&labelColor=57606a" alt="Sistema_POS" /></a>
+<a href="https://github.com/pulposky/Sistema_POS-demo"><img src="https://img.shields.io/badge/Sistema__POS-57606a?style=for-the-badge&logo=github&logoColor=white&labelColor=57606a" alt="Sistema_POS" /></a>
 <a href="https://github.com/pulposky/Marketplace-demo"><img src="https://img.shields.io/badge/Marketplace-57606a?style=for-the-badge&logo=github&logoColor=white&labelColor=57606a" alt="Marketplace" /></a>
 
 </div>
@@ -82,9 +82,9 @@ Trabajo bien en equipo, cumplo con mis compromisos y prefiero la comunicación c
 
 Proyecto de práctica para nivelar el trabajo fullstack: **React (JSX)** en el cliente y **Node.js/Express + Knex** en el servidor, migrando progresivamente de JavaScript a **TypeScript**. Incluye React Router, CSS Modules, API REST, acceso a MySQL con Knex y una estructura con **Atomic Design**.
 
-### 🛒 [Sistema_POS](https://github.com/pulposky/Sistema_POS)
+### 🛒 [Sistema_POS](https://github.com/pulposky/Sistema_POS-demo)
 
-Sistema POS en **Python con Flet** para ventas, remisiones, clientes y productos. Tiene inventario, registro de ventas, control de caja y generación de **facturas PDF**. Incluye instalador con **PyInstaller** y comparte la base de datos `senapdv` con el Marketplace.
+Punto de venta de escritorio en **Python con Flet**: venta rápida con teclado, cobro en efectivo, transferencia, Nequi, tarjeta o crédito, **caja por turno** con cierre en Excel, facturas en PDF, inventario y permisos por cajero. Comparte la base de datos `tienda_db` con el Marketplace. Presentación con capturas (código privado).
 
 ### 🛍️ [Marketplace](https://github.com/pulposky/Marketplace-demo)
 
