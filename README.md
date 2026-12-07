@@ -4,15 +4,8 @@
   <img src="assets/profile-card-light.gif" alt="Tarjeta animada de perfil: Alejandro, desarrollador web fullstack en Villavicencio, Colombia" width="100%" />
 </picture>
 
-<a href="https://portafoliosalejandro.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=1F6FEB&center=true&vCenter=true&width=640&lines=Desarrollador+Web+Fullstack+%F0%9F%9A%80;Construyo+software+para+negocios+reales;Node.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Python;Tienda+en+l%C3%ADnea+%2B+punto+de+venta+conectados" alt="Desarrollador web fullstack. Construyo software para negocios reales." />
-</a>
-
-<br/>
-
 <a href="https://portafoliosalejandro.github.io/"><img src="https://img.shields.io/badge/PORTAFOLIO-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
 <a href="mailto:alejogarcia0324@gmail.com"><img src="https://img.shields.io/badge/EMAIL-57606a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=pulposky&color=57606a&style=for-the-badge&label=VISITAS" alt="Visitas al perfil" />
 
 </div>
 
@@ -93,13 +86,6 @@ Soy **Alejandro**, desarrollador web de **Villavicencio, Colombia** 🇨🇴. Me
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg" />
-  <img src="assets/radar-light.svg" alt="Radar de habilidades" width="460" />
-</picture>
-
 </div>
 
 ## 📊 Estadísticas
@@ -119,13 +105,6 @@ Soy **Alejandro**, desarrollador web de **Villavicencio, Colombia** 🇨🇴. Me
 </picture>
 
 </div>
-
-## 🌱 Aprendiendo ahora
-
-- **Frontend:** React 19, Vite, React Router, Axios, CSS Modules
-- **Backend:** Express 5, Knex, JWT, Bcrypt
-- **Migración:** JavaScript → **TypeScript**
-- **Arquitectura:** Atomic Design
 
 ## 🤝 Hablemos
 
